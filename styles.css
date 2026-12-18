@@ -1,0 +1,172 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Centers the form container in the middle of the page */
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #f4d6cc;
+  padding: 20px;
+}
+
+.center-wrapper {
+  width: 100%;
+  max-width: 650px;
+  border: 8px solid #537887;
+  border-radius: 8px;
+  background-color: #ffffff;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+/* Header Section */
+.form-header {
+  background-color: #eff0f1;
+  padding: 18px 0;
+  text-align: center;
+  border-bottom: 1px solid #cccccc;
+}
+
+.form-header h1 {
+  font-size: 24px;
+  color: #666666;
+  font-weight: 700;
+}
+
+/* Body Section */
+.form-body {
+  padding: 22px 28px;
+}
+
+.form-row {
+  display: flex;
+  gap: 20px;
+}
+
+.form-row .form-group {
+  flex: 1;
+}
+
+.form-group {
+  margin-bottom: 16px;
+}
+
+.form-group > label {
+  display: block;
+  color: #1bba93;
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+/* Text, Email, Password, Number, Select, and Textarea Inputs */
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="number"],
+select,
+textarea {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid #d6d6d6;
+  border-radius: 4px;
+  font-size: 14px;
+  color: #333333;
+  outline: none;
+}
+
+input::placeholder {
+  color: #bbbbbb;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: #1bba93;
+}
+
+/* Radio Buttons & Checkboxes */
+.inline-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding-top: 4px;
+}
+
+.inline-options label {
+  font-size: 14px;
+  color: #555555;
+  font-weight: normal;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  cursor: pointer;
+}
+
+/* Range Slider & Green Badge (20K) */
+.range-container {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-top: 4px;
+}
+
+.range-container input[type="range"] {
+  flex: 1;
+  cursor: pointer;
+  accent-color: #1bba93;
+}
+
+.income-badge {
+  background-color: #1bba93;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: bold;
+  padding: 4px 8px;
+  border-radius: 4px;
+}
+
+/* File Input */
+input[type="file"] {
+  font-size: 13px;
+  color: #555555;
+  padding-top: 4px;
+}
+
+/* Footer Section */
+.form-footer {
+  background-color: #eff0f1;
+  padding: 14px 28px;
+  border-top: 1px solid #cccccc;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.btn-create {
+  background-color: #1bba93;
+  color: #ffffff;
+  border: none;
+  padding: 10px 24px;
+  font-size: 15px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.btn-create:hover {
+  background-color: #169c7b;
+}
+
+/* Responsive adjustment for smaller screens */
+@media (max-width: 550px) {
+  .form-row {
+    flex-direction: column;
+    gap: 0;
+  }
+}
